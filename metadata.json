@@ -1,0 +1,5 @@
+{
+  "name": "Debt vs Asset Simulator",
+  "description": "A comprehensive household finance simulator to model net worth, equity, and debt over a 60-month horizon with what-if scenarios.",
+  "requestFramePermissions": []
+}
